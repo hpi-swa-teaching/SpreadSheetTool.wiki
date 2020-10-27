@@ -1,0 +1,1 @@
+![https://gist.github.com/LinqLover/75c0bb998ef2a8bbcaa6c01fd61b5dcd](https://raw.githubusercontent.com/gist/LinqLover/75c0bb998ef2a8bbcaa6c01fd61b5dcd/raw/d08eb670f42fd7fcc0115dfdeebf6ce0def6c052/SqueakSheet-Core-Architecture.svg)
